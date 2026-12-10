@@ -1,5 +1,9 @@
 # go-wind-admin-template
 
+
+[![Last Commit](https://img.shields.io/github/last-commit/tx7do/go-wind-admin-template?style=flat-square)](https://github.com/tx7do/go-wind-admin-template/commits/main)
+[![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen?style=flat-square)](https://makeapullrequest.com)
+
 ## Install Tool
 
 ```shell
